@@ -13,4 +13,4 @@ Trains entering the network must start from a stand. Running starts are not yet 
 Passing times can not yet be recorded, so some non stop and freight trains can  have few times in the timetable.
 ### 
 Why are there no activities like in MSTS?
-Well there could be if you care to write some! I have concentrated  on making  I find the Open Rails timetable mode much more satifying   
+Well there could be if you care to write some! I have concentrated  on making timetables because  I find the Open Rails timetable mode much more satifying   
