@@ -11,3 +11,6 @@ The timetable runs from Midnight to about 14:00.
 At present goods trains do not shunt wagons, but are treated as block trains. They merely wait in sidings during shunting times. Shunting individual wagons may follow. Carriages are fully exchanged between trains.
 Trains entering the network must start from a stand. Running starts are not yet possible. Trains leaving the system "hit a wall"
 Passing times can not yet be recorded, so some non stop and freight trains can  have few times in the timetable.
+### 
+Why are there no activities like in MSTS?
+Well there could be if you care to write some! I have concentrated  on making  I find the Open Rails timetable mode much more satifying   
