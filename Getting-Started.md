@@ -1,5 +1,5 @@
 # Getting started
-From Github NewForestRoute page click on "code" or "latest release" to download and unzip into a new folder. A better alternative may be to install Github Desktop . Clone the Route and "watch" it to be notified of updates 
+From Github NewForestRoute page click on "code" or "latest release" to download and unzip into a new folder. A better alternative may be to install Github Desktop . Clone the Route
 Keep Nf route separate from existing OR or MSTS content because it uses a custom t section and global files.
 Point OR to the route location from OR Menu/options/ installation profiles
 Back in the OR menu choose timetables and the latest from the list of timetables ( ie the highest alpha numeric on offer)
@@ -11,3 +11,7 @@ Please do look at the documentation.
 ## System Requirements
 A medium spec computer, 64 bit W7 W10 with 8Gb memory
 Run with open Rails Unstable version or the ORNYMG branch of Open Rails
+### Keeping up to Date
+New Forest Route is continually updated. To be notified of changes you could make a free account at followthatpage
+https://www.followthatpage.com/
+Enter your email and the New forest github address https://github.com/rickloader/NewForestRouteV3
