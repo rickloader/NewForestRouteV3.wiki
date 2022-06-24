@@ -1,5 +1,5 @@
 # Starting the Timetable
-In the OR menu choose timetables and the latest from the list of timetables ( ie the highest alpha numeric on offer currently NfH8)
+In the OR menu choose timetables and the timetable set "PLAYER timetable" Beginners should ignore other timetable sets. In the "timetable " box choose the highest alpha numeric on offer currently NfI3. Don`t choose the "STATIC" timetable - these are empty trains
 Choose from the big list of trains. To just watch trains select an observer - one with obs in the title. Don`t run any of the following "ECS, EGS,EVS" these are empty and OR will complain about the lack of loco.
 
 ![menuselectpsd](https://user-images.githubusercontent.com/57818551/165181441-648e9814-07c5-42b8-8ccf-acf2c4110796.jpg)
