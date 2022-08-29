@@ -25,4 +25,7 @@ Always run the latest Unstable version of Open Rails, or the ORNYMG fork. Make s
 From the open rails menu choose Timetable, timetable set : PLAYER TIMETABLE : timetable: NfI3 (or the highest alpha numeric)
 Finally the train 0005ElghLE70A65H15. Then START.
 While the timetable is loading ,the train name means 00:05 Eastleigh Light Engine shed code 70A - Nine Elms (london) depot. Engine class H15.
+###### The F1 Briefing tab
+The briefing gives guidance. it is available from the start Menu. If you can only see part of the briefing press the up arrow in the RHS side bar
+The briefing is also available in game by F1 : and the middle tab between controls and procedures. you must have started the train before the in game briefing is available.
 
