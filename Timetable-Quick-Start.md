@@ -21,4 +21,8 @@ You can find info from the master spreadsheet "NfI3.ODS" Open with Libre Office 
 Please do look at the documentation.
 #### Open Rails version
 Always run the latest Unstable version of Open Rails, or the ORNYMG fork. Make sure that "simple controls" is NOT checked in options. If there is a choice run the 64bit option. In general maximise available memory, although reading emails etc in the prerun phase seems not to give problems #
- 
+ ##### An example timetable run
+From the open rails menu choose Timetable, timetable set : PLAYER TIMETABLE : timetable: NfI3 (or the highest alpha numeric)
+Finally the train 0005ElghLE70A65H15. Then START.
+While the timetable is loading ,the train name means 00:05 Eastleigh Light Engine shed code 70A - Nine Elms (london) depot. Engine class H15.
+
