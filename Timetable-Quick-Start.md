@@ -29,6 +29,7 @@ While the timetable is loading ,the train name means 00:05 Eastleigh Light Engin
 The briefing gives guidance. it is available from the start Menu. If you can only see part of the briefing press the up arrow in the RHS side bar
 The briefing is also available in game by F1 : and the middle tab between controls and procedures. you must have started the train before the in game briefing is available.
 ![0005Elgh1](https://user-images.githubusercontent.com/57818551/187102091-b7dca2e6-c941-4d51-a764-3f1613125ec7.jpg)
+
 ####### The Briefing Format
 Briefings are given as TASK: NEXT: PREV: NOTES:
 TASK: the current job
