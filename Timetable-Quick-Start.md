@@ -31,6 +31,7 @@ The briefing is also available in game by F1 : and the middle tab between contro
 ![0005Elgh1](https://user-images.githubusercontent.com/57818551/187102091-b7dca2e6-c941-4d51-a764-3f1613125ec7.jpg)
 
 ####### The Briefing Format
+
 Briefings are given as TASK: NEXT: PREV: NOTES:
 TASK: the current job
 NEXT: The next train formed by the current train in the duty cycle
