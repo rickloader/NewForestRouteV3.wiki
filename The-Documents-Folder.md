@@ -6,6 +6,6 @@ Carriage working notices are similar to EWN, but giving the formation of trains 
 The CWN is supported by the CWN appendix which gives extra info such as the carriage set numbers used for a service. format .pdf
 SR_sets_c1956 gives the individual carriage numbers comprising a carriage set. From this the exact type of vehicle can be found. format .ods excel spreadsheet
 ### The Master Timetable
-The timetable is compiled from this. It has the name Nfxx where xx is an increasing alpha numeric for each version. (Currently NfI3)
-Each train has one or more timetable columns . The spreadsheet is commented with explanations. The spreadsheet is saved as a text.csv and renamed for OR in game  as a .timetable-or. Timetable-or files can`t be read, being a mass of text. Only try to read the .ods. Format .ods can be read by free programs Libre Office or Open Office. The timetable editor included with OR can not read these big files #
+The timetable is compiled from this. It has the name Nfxx where xx is an increasing alpha numeric for each version. (Currently NfI3) . Users familiar with spreadsheets can gain useful understanding.
+Each train has one or more timetable columns . The spreadsheet is commented with explanations. Frequently a train is split over several columns to make manageable for tt mode, The spreadsheet is saved as a text.csv and renamed for OR in game  as a .timetable-or. Timetable-or files can`t be read, being a mass of text. Only try to read the .ods. Format .ods can be read by free programs Libre Office or Open Office. The timetable editor included with OR can not read these big files #
 
